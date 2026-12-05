@@ -8,8 +8,8 @@ it, at most 300 characters.
 The call: after the 5 Dec capitulation flush to $52 (-18% in 24h, from a
 $69.90 high), forced selling is exhausted and dip buyers are defending
 the $55 shelf, so an oversold bounce lifts SOL toward $59 — a step back
-toward the breakdown, not a full recovery. Wrong if a daily close breaks
-$52, which opens $48.
+toward the breakdown level, not a full recovery. The call is wrong if a
+daily close breaks $52, which opens $48.
 """
 
 import os
